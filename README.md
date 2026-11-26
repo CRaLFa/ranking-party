@@ -1,6 +1,8 @@
 # ranking-party
 
-Vite + Deno + Vue 3 + TypeScript
+Web app for playing the "Ranking Party" game (ランキングパーティー)
+
+Built with Vite, Deno, Vue 3 and TypeScript.
 
 ## Running
 
